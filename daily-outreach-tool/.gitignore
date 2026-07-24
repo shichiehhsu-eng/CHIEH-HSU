@@ -1,0 +1,5 @@
+# Contains real customer names and revenue figures generated from the
+# private source workbook — never commit to this public repo.
+# Regenerate locally with: python3 scripts/build_data.py /path/to/workbook.xlsx
+data.js
+outreach-backup-*.json
